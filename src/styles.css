@@ -1,1 +1,10 @@
 /* You can add global styles to this file, and also import other style files */
+@import "tailwindcss";
+
+:root {
+  --color-900: #c00000;
+  --color-700: #de2e03;
+  --color-500: #fc4b08;
+  --color-300: #ff7c39;
+  --color-200: #ffa460;
+}
