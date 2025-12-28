@@ -3,7 +3,6 @@ import { Component } from '@angular/core';
 import { StartComponent } from '../../components/start/start.component';
 import { SkillComponent } from '../../components/skill/skill.component';
 import { ProjectComponent } from '../../components/project/project.component';
-import { ExperienceComponent } from '../../components/experience/experience.component';
 import { CertificationComponent } from '../../components/certification/certification.component';
 import { FooterComponent } from '../../components/footer/footer.component';
 
@@ -13,7 +12,6 @@ import { FooterComponent } from '../../components/footer/footer.component';
     StartComponent,
     SkillComponent,
     ProjectComponent,
-    ExperienceComponent,
     CertificationComponent,
     FooterComponent,
   ],

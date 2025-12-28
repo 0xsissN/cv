@@ -1,1 +1,141 @@
-<p>project.component works!</p>
+<div class="w-full bg-black py-20">
+  <div class="container mx-auto px-6 md:px-12">
+    <div class="mb-16 text-center">
+      <h2 class="text-4xl md:text-5xl font-bold text-white mb-4">
+        Proyectos realizados
+      </h2>
+      <p class="text-gray-400 max-w-2xl mx-auto">
+        Explora algunos de mis proyectos realizados
+      </p>
+    </div>
+
+    <div class="relative max-w-6xl mx-auto">
+      <!-- Main Project Display -->
+      <div class="grid md:grid-cols-2 gap-8 items-center">
+        <!-- Image Side -->
+        <div
+          class="relative group overflow-hidden rounded-2xl border-2 border-gray-800 hover:border-orange-500 transition-all duration-300"
+        >
+          <img
+            [src]="currentProjectData.image"
+            [alt]="currentProjectData.title"
+            class="w-full h-96 object-cover transition-transform duration-500 group-hover:scale-110"
+          />
+          <div
+            class="absolute inset-0 bg-linear-to-t from-black via-transparent to-transparent opacity-60"
+          ></div>
+          <div class="absolute bottom-4 left-4 flex gap-2">
+            <span
+              [ngClass]="currentProjectData.categoryColor"
+              class="px-3 py-1 text-white text-xs font-semibold rounded-full"
+            >
+              {{ currentProjectData.category }}
+            </span>
+          </div>
+        </div>
+
+        <div class="space-y-4">
+          <div class="flex items-center gap-2">
+            <span class="text-orange-500 font-mono text-sm">
+              #{{ getProjectNumber() }}
+            </span>
+            <div
+              class="h-px flex-1 bg-linear-to-r from-orange-500 to-transparent"
+            ></div>
+          </div>
+
+          <h3 class="text-3xl md:text-4xl font-bold text-white">
+            {{ currentProjectData.title }}
+          </h3>
+
+          <p class="text-gray-400 leading-relaxed text-lg">
+            {{ currentProjectData.description }}
+          </p>
+
+          <div class="flex flex-wrap gap-2 pt-2">
+            @for(tech of getTechArray(); track tech) {
+            <span
+              class="px-3 py-1 bg-gray-800 text-gray-300 text-sm rounded-full"
+            >
+              {{ tech }}
+            </span>
+            }
+          </div>
+
+          <div class="flex gap-4 pt-4">
+            <a
+              [href]="currentProjectData.demoLink"
+              class="flex items-center gap-2 text-orange-500 hover:text-orange-400 transition-colors"
+            >
+              <svg
+                class="w-5 h-5"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"
+                />
+              </svg>
+              <span class="text-sm font-medium">Live Demo</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex justify-center items-center gap-4 mt-12">
+        <button
+          (click)="prevProject()"
+          class="w-12 h-12 rounded-full bg-gray-800 hover:bg-orange-500 text-white transition-all duration-300 flex items-center justify-center group"
+        >
+          <svg
+            class="w-6 h-6 transform group-hover:-translate-x-1 transition-transform"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M15 19l-7-7 7-7"
+            />
+          </svg>
+        </button>
+
+        <div class="flex gap-2">
+          @for(i of getIndicatorRange(); track i) {
+          <button
+            (click)="goToProject(i)"
+            [class.bg-orange-500]="currentProject === i"
+            [class.bg-gray-700]="currentProject !== i"
+            class="w-3 h-3 rounded-full transition-all duration-300 hover:bg-orange-400"
+          ></button>
+          }
+        </div>
+
+        <button
+          (click)="nextProject()"
+          class="w-12 h-12 rounded-full bg-gray-800 hover:bg-orange-500 text-white transition-all duration-300 flex items-center justify-center group"
+        >
+          <svg
+            class="w-6 h-6 transform group-hover:translate-x-1 transition-transform"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M9 5l7 7-7 7"
+            />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
