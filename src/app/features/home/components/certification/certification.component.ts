@@ -20,7 +20,7 @@ export class CertificationComponent {
         'Participant of the International Collegiate Programming Contest (ICPC)',
       issuer: 'ICPC',
       date: '2025',
-      image: 'assets/images/icpc.png',
+      image: 'assets/images/icpc.webp',
       badgeLink: 'assets/pdf/icpc.pdf',
       description:
         'As a participant in the International Collegiate Programming Contest (ICPC), I engaged in one of the most prestigious and competitive programming contests in the world. This experience involved solving complex algorithmic and computational problems under strict time constraints, working as part of a team to design efficient, optimized, and logically sound solutions.',

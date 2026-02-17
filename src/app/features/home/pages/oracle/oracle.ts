@@ -5,13 +5,15 @@ import { SkillComponent } from '../../components/skill/skill.component';
 import { ProjectComponent } from '../../components/project/project.component';
 import { CertificationComponent } from '../../components/certification/certification.component';
 import { FooterComponent } from '../../components/footer/footer.component';
+import { BusinessComponent } from '../../components/business/business.component';
 
 @Component({
   selector: 'app-oracle',
   imports: [
     StartComponent,
-    SkillComponent,
+    BusinessComponent,
     ProjectComponent,
+    SkillComponent,
     CertificationComponent,
     FooterComponent,
   ],

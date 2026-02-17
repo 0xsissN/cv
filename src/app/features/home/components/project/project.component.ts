@@ -19,7 +19,7 @@ export class ProjectComponent {
       title: 'Counseling And Guidance Medical History',
       description:
         'The primary goal of this project, developed at Universidad Privada Domingo Savio (UPDS), is to combine technology and mental health services to create a practical, secure, and user-friendly solution tailored to the needs of psychologists within an academic and professional context.',
-      image: 'assets/images/mental-health.png',
+      image: 'assets/images/mental-health.webp',
       category: 'Web App',
       categoryColor: 'bg-purple-600',
       technologies: 'Angular, .NET, SQL Server',
@@ -30,7 +30,7 @@ export class ProjectComponent {
       title: 'Business Roundtable',
       description:
         'This project was designed and developed at Universidad Privada Domingo Savio (UPDS) as an academic initiative aimed at integrating technology and business innovation. It provides businesses with the possibility to select participation plans according to their needs and schedule meetings with other companies in a structured and efficient way, offering a scalable and user-friendly digital solution that strengthens inter-business communication and encourages sustainable professional growth.',
-      image: 'assets/images/business.png',
+      image: 'assets/images/business.webp',
       category: 'Dashboard',
       categoryColor: 'bg-blue-600',
       technologies: 'Angular, Firebase',

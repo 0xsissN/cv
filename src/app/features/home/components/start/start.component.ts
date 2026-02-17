@@ -1,13 +1,9 @@
 import { Component } from '@angular/core';
 
-import { NavbarComponent } from '../navbar/navbar.component';
-
 @Component({
   selector: 'app-start',
-  imports: [NavbarComponent],
+  imports: [],
   templateUrl: './start.component.html',
   styleUrl: './start.component.css',
 })
-export class StartComponent {
-
-}
+export class StartComponent {}
