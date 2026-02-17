@@ -39,6 +39,11 @@ export class SkillComponent {
       gradient: 'bg-linear-to-br from-pink-500 to-pink-700',
     },
     {
+      name: 'C++',
+      image: 'https://skillicons.dev/icons?i=cpp',
+      gradient: 'bg-linear-to-br from-blue-500 to-blue-700',
+    },
+    {
       name: 'MySQL',
       image: 'https://skillicons.dev/icons?i=mysql',
       gradient: 'bg-linear-to-br from-pink-500 to-pink-700',
