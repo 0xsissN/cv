@@ -1,11 +1,11 @@
 import { Component } from '@angular/core';
-import { CommonModule } from '@angular/common';
+import { CommonModule, NgOptimizedImage } from '@angular/common';
 
 import { Project } from '../../../../shared/types/project.type';
 
 @Component({
   selector: 'app-project',
-  imports: [CommonModule],
+  imports: [CommonModule, NgOptimizedImage],
   templateUrl: './project.component.html',
   styleUrl: './project.component.css',
 })
@@ -13,7 +13,7 @@ export class ProjectComponent {
   currentProject = 0;
   totalProjects = 3;
 
-  projects: { [key: number]: Project } = {
+  projects: Record<number, Project> = {
     0: {
       id: 1,
       title: 'Counseling And Guidance Medical History',

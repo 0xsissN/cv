@@ -1,18 +1,12 @@
 import { Component } from '@angular/core';
-import { CommonModule } from '@angular/common';
+import { CommonModule, NgOptimizedImage } from '@angular/common';
 
-interface Skill {
-  name: string;
-  image?: string;
-  gradient: string;
-  isText?: boolean;
-  text?: string;
-}
+import { Skill } from '../../../../shared/types/skill.type';
 
 @Component({
   selector: 'app-skill',
   standalone: true,
-  imports: [CommonModule],
+  imports: [CommonModule, NgOptimizedImage],
   templateUrl: './skill.component.html',
   styleUrl: './skill.component.css',
 })

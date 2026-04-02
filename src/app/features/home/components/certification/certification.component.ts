@@ -1,18 +1,19 @@
 import { Component } from '@angular/core';
-import { CommonModule } from '@angular/common';
+import { CommonModule, NgOptimizedImage } from '@angular/common';
+
 import { Certification } from '../../../../shared/types/certification.type';
 
 @Component({
   selector: 'app-certification',
   standalone: true,
-  imports: [CommonModule],
+  imports: [CommonModule, NgOptimizedImage],
   templateUrl: './certification.component.html',
   styleUrl: './certification.component.css',
 })
 export class CertificationComponent {
   currentCert = 0;
 
-  certifications: { [key: number]: Certification } = {
+  certifications: Record<number, Certification> = {
     0: {
       id: 1,
       title:

@@ -1,6 +1,26 @@
 <app-start></app-start>
-<app-business></app-business>
-<app-project></app-project>
-<app-skill></app-skill>
-<app-certification></app-certification>
+@defer (on viewport) {
+  <app-business></app-business>
+} @placeholder {
+  <div class="h-20 bg-black"></div>
+}
+
+@defer (on viewport) {
+  <app-project></app-project>
+} @placeholder {
+  <div class="h-96 bg-black"></div>
+}
+
+@defer (on viewport) {
+  <app-skill></app-skill>
+} @placeholder {
+  <div class="h-20 bg-black"></div>
+}
+
+@defer (on viewport) {
+  <app-certification></app-certification>
+} @placeholder {
+  <div class="h-96 bg-black"></div>
+}
+
 <app-footer></app-footer>

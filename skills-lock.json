@@ -1,6 +1,11 @@
 {
   "version": 1,
   "skills": {
+    "angular-performance": {
+      "source": "gentleman-programming/gentleman-skills",
+      "sourceType": "github",
+      "computedHash": "0e9592a304576bc440c0ab3b1599389057ed0dde4876d920dcad46522b9ea5fc"
+    },
     "frontend-design": {
       "source": "anthropics/skills",
       "sourceType": "github",

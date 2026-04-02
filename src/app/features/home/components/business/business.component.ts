@@ -1,15 +1,12 @@
 import { Component } from '@angular/core';
-import { CommonModule } from '@angular/common';
+import { CommonModule, NgOptimizedImage } from '@angular/common';
 
-interface Business {
-  name: string;
-  image: string;
-}
+import { Business } from '../../../../shared/types/business.type';
 
 @Component({
   selector: 'app-business',
   standalone: true,
-  imports: [CommonModule],
+  imports: [CommonModule, NgOptimizedImage],
   templateUrl: './business.component.html',
   styleUrl: './business.component.css',
 })
