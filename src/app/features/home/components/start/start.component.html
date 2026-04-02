@@ -2,7 +2,7 @@
   class="min-h-screen w-full bg-linear-to-br from-orange-500 via-red-600 to-purple-900 relative overflow-hidden flex flex-col justify-center"
 >
   <div
-    class="hidden lg:flex fixed left-0 top-1/2 -translate-y-1/2 flex-col gap-4 bg-opacity-10 backdrop-blur-md rounded-r-2xl p-4 shadow-2xl z-10"
+    class="hidden lg:flex fixed left-0 top-1/2 -translate-y-1/2 flex-col gap-4 bg-opacity-10 backdrop-blur-md rounded-r-2xl p-4 shadow-2xl z-10 border border-white/10"
   >
     <a
       href="https://github.com/0xsissN"
@@ -44,33 +44,13 @@
           stroke-linecap="round"
           stroke-linejoin="round"
           d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75"
-        />
-      </svg>
-    </a>
-    <a
-      href="assets/pdf/cv-nicolas-sivila-en.pdf"
-      download
-      class="group flex items-center gap-3 text-white hover:text-orange-300 transition-all duration-300"
-    >
-      <svg
-        xmlns="http://www.w3.org/2000/svg"
-        fill="none"
-        viewBox="0 0 24 24"
-        stroke-width="1.5"
-        stroke="currentColor"
-        class="size-6"
-      >
-        <path
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          d="M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3"
         />
       </svg>
     </a>
   </div>
 
   <div
-    class="lg:hidden fixed bottom-6 left-1/2 -translate-x-1/2 flex gap-4 bg-opacity-10 backdrop-blur-md rounded-full px-6 py-3 shadow-2xl z-10"
+    class="lg:hidden fixed bottom-6 left-1/2 -translate-x-1/2 flex gap-4 bg-opacity-10 backdrop-blur-md rounded-full px-6 py-3 shadow-2xl z-10 border border-white/10"
   >
     <a
       href="https://github.com/0xsissN"
@@ -115,45 +95,38 @@
         />
       </svg>
     </a>
-    <a
-      href="assets/pdf/cv-nico.pdf"
-      download
-      class="group flex items-center gap-3 text-white hover:text-orange-300 transition-all duration-300"
-    >
-      <svg
-        xmlns="http://www.w3.org/2000/svg"
-        fill="none"
-        viewBox="0 0 24 24"
-        stroke-width="1.5"
-        stroke="currentColor"
-        class="size-6"
-      >
-        <path
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          d="M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3"
-        />
-      </svg>
-    </a>
   </div>
 
-  <div class="container mx-auto px-6 md:px-12">
+  <div class="container mx-auto px-6 md:px-12 relative z-10">
     <div class="grid md:grid-cols-2 gap-12 items-center">
       <div class="text-white space-y-6">
         <p
-          class="text-orange-200 text-sm md:text-base font-medium tracking-wider"
+          class="text-orange-200 text-sm md:text-base font-medium tracking-[0.3em] uppercase font-mono opacity-0 animate-fade-in-up"
         >
-          HI, I'M
+          Hi, I'm
         </p>
-        <h1 class="text-5xl md:text-7xl font-bold leading-tight">
+        <h1 class="text-5xl md:text-7xl font-bold leading-tight font-display">
           Nicolas Sivila
           <br />
           <span
-            class="text-transparent bg-clip-text bg-linear-to-r from-orange-200 to-white"
+            class="text-transparent bg-clip-text bg-linear-to-r from-orange-200 via-white to-orange-200"
           >
             Systems Engineer
           </span>
         </h1>
+        <p class="text-gray-300 text-lg max-w-md opacity-0 animate-fade-in-up delay-300">
+          Building elegant solutions through code. Passionate about creating
+          impactful digital experiences.
+        </p>
+        <div class="flex gap-4 pt-4 opacity-0 animate-fade-in-up delay-500">
+          <a
+            href="assets/pdf/cv-nicolas-sivila-en.pdf"
+            download
+            class="px-6 py-3 bg-orange-500 hover:bg-orange-600 text-white font-semibold rounded-lg transition-all duration-300 transform hover:-translate-y-1 hover:shadow-lg hover:shadow-orange-500/25"
+          >
+            Download CV
+          </a>
+        </div>
       </div>
 
       <div class="hidden md:flex items-center justify-center">
@@ -181,9 +154,9 @@
                   d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"
                 />
               </svg>
-              <p class="text-2xl font-bold">Code.</p>
-              <p class="text-2xl font-bold">Create.</p>
-              <p class="text-2xl font-bold">Innovate.</p>
+              <p class="text-2xl font-bold font-display">Code.</p>
+              <p class="text-2xl font-bold font-display">Create.</p>
+              <p class="text-2xl font-bold font-display">Innovate.</p>
             </div>
           </div>
         </div>
