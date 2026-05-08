@@ -1,0 +1,61 @@
+{
+  "start.greeting": "Hola, soy",
+  "start.position": "Estudiante de Ingeniería de Sistemas",
+  "start.about": "Ingeniero de Sistemas Full Stack especializado en arquitecturas backend escalables, desarrollo frontend moderno, diseño de APIs, optimización de bases de datos y soluciones integradas con IA.",
+  "start.code": "Código.",
+  "start.create": "Crear.",
+  "start.innovate": "Innovar.",
+
+  "project.title": "Proyectos Completados",
+  "project.description": "Explora algunos de mis proyectos completados",
+
+  "project.support.title": "Soporte Técnico UPDS",
+  "project.support.description": "Technical Support UPDS es una plataforma centralizada diseñada para gestionar activos de TI y operaciones de soporte dentro de la institución. Actualmente, el sistema se enfoca en la gestión de inventario y está planificado expandirse con funcionalidades como préstamo de equipos, registros de mantenimiento y seguimiento de incidencias.",
+  "project.support.image": "assets/images/support.webp",
+  "project.support.technologies": "Angular, .NET, SQL Server",
+  "project.support.demoLink": "https://tarija.upds.edu.bo/soporte/",
+
+  "project.medical.title": "Historia Clínica de Consejería y Orientación",
+  "project.medical.description": "El objetivo principal de este proyecto, desarrollado en la Universidad Privada Domingo Savio (UPDS), es combinar tecnología y servicios de salud mental para crear una solución práctica, segura y fácil de usar, adaptada a las necesidades de los psicólogos dentro de un contexto académico y profesional.",
+  "project.medical.image": "assets/images/mental-health.webp",
+  "project.medical.technologies": "Angular, .NET, SQL Server",
+  "project.medical.demoLink": "https://tarija.upds.edu.bo/historia-clinica/",
+
+  "project.business.title": "Rueda de Negocios",
+  "project.business.description": "Este proyecto fue diseñado y desarrollado en la Universidad Privada Domingo Savio (UPDS) como una iniciativa académica orientada a integrar tecnología e innovación empresarial. Permite a las empresas seleccionar planes de participación según sus necesidades y programar reuniones con otras compañías de manera estructurada y eficiente, ofreciendo una solución digital escalable y fácil de usar que fortalece la comunicación interempresarial y fomenta el crecimiento profesional sostenible.",
+  "project.business.image": "assets/images/business.webp",
+  "project.business.technologies": "Angular, Firebase",
+  "project.business.demoLink": "https://tarija.upds.edu.bo/rueda-empresarial/",
+
+  "certification.title": "Certificaciones",
+  "certification.description": "Validación de conocimientos y habilidades técnicas",
+
+  "certification.icpc.2025.title": "Participante del Concurso Internacional Universitario de Programación (ICPC-2025)",
+  "certification.icpc.2025.issuer": "ICPC-2025",
+  "certification.icpc.2025.date": "2025",
+  "certification.icpc.2025.image": "assets/images/icpc.webp",
+  "certification.icpc.2025.badgeLink": "assets/pdf/icpc.pdf",
+  "certification.icpc.2025.description": "Como participante del Concurso Internacional Universitario de Programación (ICPC), participé en una de las competencias de programación más prestigiosas y competitivas del mundo. Esta experiencia implicó resolver problemas algorítmicos y computacionales complejos bajo estrictas limitaciones de tiempo, trabajando en equipo para diseñar soluciones eficientes, optimizadas y lógicamente sólidas.",
+  "certification.icpc.2025.skills": "Algoritmos, Estructuras de Datos, Programación",
+  "certification.icpc.2025.color": "bg-blue-500",
+
+  "certification.relational_database.2026.title": "Base de Datos Relacional",
+  "certification.relational_database.2026.issuer": "FreeCodeCamp",
+  "certification.relational_database.2026.date": "2026",
+  "certification.relational_database.2026.image": "https://cdn.neow.in/news/images/uploaded/2021/03/1615067291_freecodecamp_story.jpg",
+  "certification.relational_database.2026.badgeLink": "https://www.freecodecamp.org/certification/oracleshadow/relational-databases-v9",
+  "certification.relational_database.2026.description": "Esta certificación valida mi comprensión de las bases de datos relacionales, incluyendo SQL, diseño de bases de datos y principios de gestión de datos. Demuestra mi capacidad para trabajar con bases de datos y administrar información de manera eficiente.",
+  "certification.relational_database.2026.skills": "SQL",
+  "certification.relational_database.2026.color": "bg-green-500",
+
+  "certification.english_for_it_2.2026.title": "Inglés para IT 2",
+  "certification.english_for_it_2.2026.issuer": "Cisco Networking Academy",
+  "certification.english_for_it_2.2026.date": "2026",
+  "certification.english_for_it_2.2026.image": "https://www.pue.es/Areas/Academy/Resources/Images/Sections/Programs/Cisco/og-cisco.png",
+  "certification.english_for_it_2.2026.badgeLink": "https://www.credly.com/badges/bd2d0ad3-55be-4cf3-8b88-b4f8d22be946",
+  "certification.english_for_it_2.2026.description": "English for IT 2 es un curso avanzado enfocado en desarrollar habilidades de comunicación profesional en inglés específicamente para el área de Tecnologías de la Información. El curso enfatiza vocabulario técnico, redacción de documentación, correos formales, presentaciones y comunicación efectiva dentro de entornos de desarrollo de software y negocios.",
+  "certification.english_for_it_2.2026.skills": "Inglés, IT",
+  "certification.english_for_it_2.2026.color": "bg-orange-500",
+
+  "footer.reserved": "Todos los derechos reservados."
+}
