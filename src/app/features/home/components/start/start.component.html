@@ -33,7 +33,7 @@
           d="M2.25 12.75V12A2.25 2.25 0 0 1 4.5 9.75h15A2.25 2.25 0 0 1 21.75 12v.75m-8.69-6.44-2.12-2.12a1.5 1.5 0 0 0-1.061-.44H4.5A2.25 2.25 0 0 0 2.25 6v12a2.25 2.25 0 0 0 2.25 2.25h15A2.25 2.25 0 0 0 21.75 18V9a2.25 2.25 0 0 0-2.25-2.25h-5.379a1.5 1.5 0 0 1-1.06-.44Z" />
       </svg>
     </a>
-    <button
+    <button (click)="changeLanguage()"
       class="group flex items-center gap-3 text-white hover:text-orange-300 transition-all duration-300 cursor-pointer">
       <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
         class="size-6">
@@ -76,7 +76,7 @@
           d="M2.25 12.75V12A2.25 2.25 0 0 1 4.5 9.75h15A2.25 2.25 0 0 1 21.75 12v.75m-8.69-6.44-2.12-2.12a1.5 1.5 0 0 0-1.061-.44H4.5A2.25 2.25 0 0 0 2.25 6v12a2.25 2.25 0 0 0 2.25 2.25h15A2.25 2.25 0 0 0 21.75 18V9a2.25 2.25 0 0 0-2.25-2.25h-5.379a1.5 1.5 0 0 1-1.06-.44Z" />
       </svg>
     </a>
-    <button
+    <button (click)="changeLanguage()"
       class="group flex items-center gap-3 text-white hover:text-orange-300 transition-all duration-300 cursor-pointer">
       <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
         class="size-6">
@@ -91,19 +91,17 @@
       <div class="text-white space-y-6">
         <p
           class="text-orange-200 text-sm md:text-base font-medium tracking-[0.3em] uppercase font-mono opacity-0 animate-fade-in-up">
-          Hi, I'm
+          {{ 'start.greeting' | translate }}
         </p>
         <h1 class="text-5xl md:text-7xl font-bold leading-tight font-display">
           Nicolas Sivila
           <br />
           <span class="bg-clip-text bg-linear-to-r text-orange-200 text-4xl">
-            Systems Engineering Student
+            {{ 'start.position' | translate }}
           </span>
         </h1>
         <p class="text-gray-300 text-lg max-w-md opacity-0 animate-fade-in-up delay-300">
-          Full Stack Systems Engineer specialized in scalable backend
-          architectures, modern frontend development, API design, database
-          optimization, and AI-integrated solutions.
+          {{ 'start.about' | translate }}
         </p>
       </div>
 
@@ -122,9 +120,9 @@
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
                   d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
               </svg>
-              <p class="text-2xl font-bold font-display">Code.</p>
-              <p class="text-2xl font-bold font-display">Create.</p>
-              <p class="text-2xl font-bold font-display">Innovate.</p>
+              <p class="text-2xl font-bold font-display">{{ 'start.code' | translate }}</p>
+              <p class="text-2xl font-bold font-display">{{ 'start.create' | translate }}</p>
+              <p class="text-2xl font-bold font-display">{{ 'start.innovate' | translate }}</p>
             </div>
           </div>
         </div>

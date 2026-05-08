@@ -11,51 +11,26 @@
 
   "project.support.title": "Technical Support UPDS",
   "project.support.description": "Technical Support UPDS is a centralized platform designed to manage IT assets and support operations within the institution. The system currently focuses on inventory management and is planned to expand with features like equipment lending, maintenance records, and incident tracking.",
-  "project.support.image": "assets/images/support.webp",
-  "project.support.technologies": "Angular, .NET, SQL Server",
-  "project.support.demoLink": "https://tarija.upds.edu.bo/soporte/",
 
   "project.medical.title": "Counseling And Guidance Medical History",
   "project.medical.description": "The primary goal of this project, developed at Universidad Privada Domingo Savio (UPDS), is to combine technology and mental health services to create a practical, secure, and user-friendly solution tailored to the needs of psychologists within an academic and professional context.",
-  "project.medical.image": "assets/images/mental-health.webp",
-  "project.medical.technologies": "Angular, .NET, SQL Server",
-  "project.medical.demoLink": "https://tarija.upds.edu.bo/historia-clinica/",
 
   "project.business.title": "Business Roundtable",
   "project.business.description": "This project was designed and developed at Universidad Privada Domingo Savio (UPDS) as an academic initiative aimed at integrating technology and business innovation. It provides businesses with the possibility to select participation plans according to their needs and schedule meetings with other companies in a structured and efficient way, offering a scalable and user-friendly digital solution that strengthens inter-business communication and encourages sustainable professional growth.",
-  "project.business.image": "assets/images/business.webp",
-  "project.business.technologies": "Angular, Firebase",
-  "project.business.demoLink": "https://tarija.upds.edu.bo/rueda-empresarial/",
 
   "certification.title": "Certifications",
   "certification.description": "Validation of knowledge and technical skills",
 
-  "certification.icpc.2025.title": "Participant of the International Collegiate Programming Contest (ICPC-2025)",
-  "certification.icpc.2025.issuer": "ICPC-2025",
-  "certification.icpc.2025.date": "2025",
-  "certification.icpc.2025.image": "assets/images/icpc.webp",
-  "certification.icpc.2025.badgeLink": "assets/pdf/icpc.pdf",
+  "certification.icpc.2025.title": "ICPC-2025",
+  "certification.icpc.2025.issuer": "International Collegiate Programming Contest",
   "certification.icpc.2025.description": "As a participant in the International Collegiate Programming Contest (ICPC), I engaged in one of the most prestigious and competitive programming contests in the world. This experience involved solving complex algorithmic and computational problems under strict time constraints, working as part of a team to design efficient, optimized, and logically sound solutions.",
-  "certification.icpc.2025.skills": "Algorithms, Data Structures, Programming",
-  "certification.icpc.2025.color": "bg-blue-500",
 
   "certification.relational_database.2026.title": "Relational Database",
-  "certification.relational_database.2026.issuer": "FreeCodeCamp",
-  "certification.relational_database.2026.date": "2026",
-  "certification.relational_database.2026.image": "https://cdn.neow.in/news/images/uploaded/2021/03/1615067291_freecodecamp_story.jpg",
-  "certification.relational_database.2026.badgeLink": "https://www.freecodecamp.org/certification/oracleshadow/relational-databases-v9",
   "certification.relational_database.2026.description": "This certification validates my understanding of relational databases, including SQL, database design, and data management principles. It demonstrates my ability to work with databases and manage data effectively.",
-  "certification.relational_database.2026.skills": "SQL",
-  "certification.relational_database.2026.color": "bg-green-500",
 
   "certification.english_for_it_2.2026.title": "English for IT 2",
   "certification.english_for_it_2.2026.issuer": "Cisco Networking Academy",
-  "certification.english_for_it_2.2026.date": "2026",
-  "certification.english_for_it_2.2026.image": "https://www.pue.es/Areas/Academy/Resources/Images/Sections/Programs/Cisco/og-cisco.png",
-  "certification.english_for_it_2.2026.badgeLink": "https://www.credly.com/badges/bd2d0ad3-55be-4cf3-8b88-b4f8d22be946",
   "certification.english_for_it_2.2026.description": "English for IT 2 is an advanced course focused on developing professional English communication skills specifically for the Information Technology field. The course emphasizes technical vocabulary, documentation writing, formal emails, presentations, and effective communication within software development and business environments.",
-  "certification.english_for_it_2.2026.skills": "English, IT",
-  "certification.english_for_it_2.2026.color": "bg-orange-500",
 
   "footer.reserved": "All rights reserved."
 }

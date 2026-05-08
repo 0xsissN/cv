@@ -6,6 +6,5 @@ export interface Certification {
   image: string;
   badgeLink: string;
   description: string;
-  skills: string;
   color: string;
 }

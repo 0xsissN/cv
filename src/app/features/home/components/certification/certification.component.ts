@@ -1,67 +1,60 @@
 import { Component, computed, signal } from '@angular/core';
 import { CommonModule, NgOptimizedImage } from '@angular/common';
 
+import { TranslatePipe } from '@ngx-translate/core';
+
 import { Certification } from '../../../../shared/types/certification.type';
 
 @Component({
   selector: 'app-certification',
   standalone: true,
-  imports: [CommonModule, NgOptimizedImage],
+  imports: [CommonModule, NgOptimizedImage, TranslatePipe],
   templateUrl: './certification.component.html',
   styleUrl: './certification.component.css',
 })
 export class CertificationComponent {
   currentCert = signal<number>(0);
 
-  certifications: Record<number, Certification> = {
-    0: {
+  certifications: Certification[] = [
+    {
       id: 1,
-      title:
-        'Participant of the International Collegiate Programming Contest (ICPC-2025)',
-      issuer: 'ICPC-2025',
+      title: 'certification.icpc.2025.title',
+      issuer: 'certification.icpc.2025.issuer',
       date: '2025',
       image: 'assets/images/icpc.webp',
       badgeLink: 'assets/pdf/icpc.pdf',
-      description:
-        'As a participant in the International Collegiate Programming Contest (ICPC), I engaged in one of the most prestigious and competitive programming contests in the world. This experience involved solving complex algorithmic and computational problems under strict time constraints, working as part of a team to design efficient, optimized, and logically sound solutions.',
-      skills: 'Algorithms, Data Structures, Programming',
+      description: 'certification.icpc.2025.description',
       color: 'bg-blue-500',
     },
-    1: {
+    {
       id: 2,
-      title: 'Relational Database',
+      title: 'certification.relational_database.2026.title',
       issuer: 'FreeCodeCamp',
       date: '2026',
       image:
         'https://cdn.neow.in/news/images/uploaded/2021/03/1615067291_freecodecamp_story.jpg',
       badgeLink:
         'https://www.freecodecamp.org/certification/oracleshadow/relational-databases-v9',
-      description:
-        'This certification validates my understanding of relational databases, including SQL, database design, and data management principles. It demonstrates my ability to work with databases and manage data effectively.',
-      skills: 'SQL',
+      description: 'certification.relational_database.2026.description',
       color: 'bg-green-500',
     },
-    2: {
+    {
       id: 3,
-      title: 'English for IT 2',
-      issuer: 'Cisco Networking Academy',
+      title: 'certification.english_for_it_2.2026.title',
+      issuer: 'certification.english_for_it_2.2026.issuer',
       date: '2026',
       image:
         'https://www.pue.es/Areas/Academy/Resources/Images/Sections/Programs/Cisco/og-cisco.png',
       badgeLink:
         'https://www.credly.com/badges/bd2d0ad3-55be-4cf3-8b88-b4f8d22be946',
-      description:
-        'English for IT 2 is an advanced course focused on developing professional English communication skills specifically for the Information Technology field. The course emphasizes technical vocabulary, documentation writing, formal emails, presentations, and effective communication within software development and business environments.',
-      skills: 'English, IT',
+      description: 'certification.english_for_it_2.2026.description',
       color: 'bg-orange-500',
     },
-  };
+  ];
 
   totalCerts = computed(() => Object.keys(this.certifications).length);
 
   currentCertData = computed(() => this.certifications[this.currentCert()]);
-
-  skillsArray = computed(() => this.currentCertData().skills.split(', '));
 
   certNumber = computed(() =>
     String(this.currentCertData().id).padStart(2, '0'),
