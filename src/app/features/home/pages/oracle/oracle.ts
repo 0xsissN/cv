@@ -18,6 +18,5 @@ import { BusinessComponent } from '../../components/business/business.component'
     FooterComponent,
   ],
   templateUrl: './oracle.html',
-  styleUrl: './oracle.css',
 })
 export class Oracle {}

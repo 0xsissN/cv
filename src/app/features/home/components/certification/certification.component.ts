@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, computed, signal } from '@angular/core';
 import { CommonModule, NgOptimizedImage } from '@angular/common';
 
 import { Certification } from '../../../../shared/types/certification.type';
@@ -11,7 +11,7 @@ import { Certification } from '../../../../shared/types/certification.type';
   styleUrl: './certification.component.css',
 })
 export class CertificationComponent {
-  currentCert = 0;
+  currentCert = signal<number>(0);
 
   certifications: Record<number, Certification> = {
     0: {
@@ -55,50 +55,33 @@ export class CertificationComponent {
       skills: 'English, IT',
       color: 'bg-orange-500',
     },
-    3: {
-      id: 4,
-      title: 'Legacy Javascript Algorithms and Data Structures',
-      issuer: 'FreeCodeCamp',
-      date: '2024',
-      image:
-        'https://cdn.neow.in/news/images/uploaded/2021/03/1615067291_freecodecamp_story.jpg',
-      badgeLink:
-        'https://www.freecodecamp.org/certification/oracleshadow/javascript-algorithms-and-data-structures',
-      description:
-        'This certification validates my understanding of JavaScript algorithms and data structures. It demonstrates my ability to work with JavaScript and manage data effectively.',
-      skills: 'JavaScript',
-      color: 'bg-red-600',
-    },
   };
 
-  totalCerts = Object.keys(this.certifications).length;
+  totalCerts = computed(() => Object.keys(this.certifications).length);
 
-  get currentCertData(): Certification {
-    return this.certifications[this.currentCert];
-  }
+  currentCertData = computed(() => this.certifications[this.currentCert()]);
+
+  skillsArray = computed(() => this.currentCertData().skills.split(', '));
+
+  certNumber = computed(() =>
+    String(this.currentCertData().id).padStart(2, '0'),
+  );
+
+  indicatorRange = computed(() =>
+    Array.from({ length: this.totalCerts() }, (_, i) => i),
+  );
 
   nextCert(): void {
-    this.currentCert = (this.currentCert + 1) % this.totalCerts;
+    this.currentCert.set((this.currentCert() + 1) % this.totalCerts());
   }
 
   prevCert(): void {
-    this.currentCert =
-      (this.currentCert - 1 + this.totalCerts) % this.totalCerts;
+    this.currentCert.set(
+      (this.currentCert() - 1 + this.totalCerts()) % this.totalCerts(),
+    );
   }
 
   goToCert(index: number): void {
-    this.currentCert = index;
-  }
-
-  getSkillsArray(): string[] {
-    return this.currentCertData.skills.split(', ');
-  }
-
-  getCertNumber(): string {
-    return String(this.currentCertData.id).padStart(2, '0');
-  }
-
-  getIndicatorRange(): number[] {
-    return Array.from({ length: this.totalCerts }, (_, i) => i);
+    this.currentCert.set(index);
   }
 }

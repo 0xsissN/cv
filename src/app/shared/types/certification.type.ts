@@ -4,7 +4,7 @@ export interface Certification {
   issuer: string;
   date: string;
   image: string;
-  badgeLink?: string;
+  badgeLink: string;
   description: string;
   skills: string;
   color: string;
