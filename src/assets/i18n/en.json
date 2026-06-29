@@ -1,10 +1,10 @@
 {
   "start.greeting": "Hi, I'm",
-  "start.position": "Systems Engineering Student",
-  "start.about": "Full Stack Systems Engineer specialized in scalable backend architectures, modern frontend development, API design, database optimization, and AI-integrated solutions.",
-  "start.code": "Code.",
-  "start.create": "Create.",
-  "start.innovate": "Innovate.",
+  "start.position": "Backend-focused Full Stack Developer",
+  "start.about": "Backend-focused Full Stack Developer with experience building web applications using .NET, Angular, and SQL Server. Passionate about backend development, RESTful APIs, software architecture, and building scalable, maintainable solutions.",
+  "start.code": "Backend.",
+  "start.create": "Architecture.",
+  "start.innovate": "Performance.",
   "start.cv": "assets/pdf/cv-nicolas-sivila-en.pdf",
   "start.title.lg": "Change language",
 

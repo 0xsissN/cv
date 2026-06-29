@@ -1,10 +1,10 @@
 {
   "start.greeting": "Hola, soy",
-  "start.position": "Estudiante de Ingeniería Sistemas",
-  "start.about": "Ingeniero de Sistemas Full Stack especializado en arquitecturas backend escalables, desarrollo frontend moderno, diseño de APIs, optimización de bases de datos y soluciones integradas con IA.",
-  "start.code": "Código.",
-  "start.create": "Crear.",
-  "start.innovate": "Innovar.",
+  "start.position": "Desarrollador Full Stack con enfoque en Backend",
+  "start.about": "Desarrollador Full Stack con enfoque en Backend, con experiencia desarrollando aplicaciones web utilizando .NET, Angular y SQL Server. Disfruto diseñar APIs REST, optimizar bases de datos y desarrollar aplicaciones escalables siguiendo principios de arquitectura limpia.",
+  "start.code": "Backend.",
+  "start.create": "Arquitectura.",
+  "start.innovate": "Rendimiento.",
   "start.cv": "assets/pdf/cv-nicolas-sivila-es.pdf",
   "start.title.lg": "Cambiar lenguaje",
 
