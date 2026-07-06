@@ -19,10 +19,8 @@
         <a [href]="currentProjectData().demoLink" target="_blank">
           <div
             class="relative group overflow-hidden rounded-2xl border-2 border-gray-800 hover:border-orange-500 transition-all duration-300">
-            <img [ngSrc]="currentProjectData().image" [alt]="currentProjectData().title | translate" width="800"
-              height="450"
-              class="w-full h-auto aspect-video object-cover transition-transform duration-500 group-hover:scale-110"
-              priority />
+            <img [ngSrc]="currentProjectData().image" [alt]="currentProjectData().title | translate" width="850"
+              height="450" class="w-full h-auto aspect-video object-contain" priority />
           </div>
         </a>
 

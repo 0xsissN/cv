@@ -31,8 +31,7 @@ export class CertificationComponent {
       title: 'certification.relational_database.2026.title',
       issuer: 'FreeCodeCamp',
       date: '2026',
-      image:
-        'https://cdn.neow.in/news/images/uploaded/2021/03/1615067291_freecodecamp_story.jpg',
+      image: 'assets/images/freecodecamp.webp',
       badgeLink:
         'https://www.freecodecamp.org/certification/oracleshadow/relational-databases-v9',
       description: 'certification.relational_database.2026.description',
@@ -43,8 +42,7 @@ export class CertificationComponent {
       title: 'certification.english_for_it_2.2026.title',
       issuer: 'certification.english_for_it_2.2026.issuer',
       date: '2026',
-      image:
-        'https://www.pue.es/Areas/Academy/Resources/Images/Sections/Programs/Cisco/og-cisco.png',
+      image: 'assets/images/cisco.webp',
       badgeLink:
         'https://www.credly.com/badges/bd2d0ad3-55be-4cf3-8b88-b4f8d22be946',
       description: 'certification.english_for_it_2.2026.description',

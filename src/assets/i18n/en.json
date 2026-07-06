@@ -20,6 +20,12 @@
   "project.business.title": "Business Roundtable",
   "project.business.description": "This project was designed and developed at Universidad Privada Domingo Savio (UPDS) as an academic initiative aimed at integrating technology and business innovation. It provides businesses with the possibility to select participation plans according to their needs and schedule meetings with other companies in a structured and efficient way, offering a scalable and user-friendly digital solution that strengthens inter-business communication and encourages sustainable professional growth.",
 
+  "project.attendance.title": "Medical Attendance Control System",
+  "project.attendance.description": "A web-based attendance management system developed for Universidad Privada Domingo Savio (UPDS). It connects with the university's central academic database to retrieve student, instructor, and course information, enabling automatic course creation, efficient attendance tracking, and centralized record management for the School of Medicine.",
+
+  "project.bandy.title": "E-Commerce Platform for a Meat Products Store",
+  "project.bandy.description": "A modern e-commerce web application developed for a meat products store. Customers can browse products, manage their shopping cart, complete the checkout process, and generate a pre-filled WhatsApp order to finalize their purchase, providing a simple and accessible shopping experience without requiring a traditional online payment gateway.",
+
   "certification.title": "Certifications",
   "certification.description": "Validation of knowledge and technical skills",
 

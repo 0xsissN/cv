@@ -21,10 +21,6 @@ export class SkillComponent {
       image: 'https://skillicons.dev/icons?i=dotnet',
     },
     {
-      name: 'TypeScript',
-      image: 'https://skillicons.dev/icons?i=ts',
-    },
-    {
       name: 'Git',
       image: 'https://skillicons.dev/icons?i=git',
     },
@@ -35,6 +31,14 @@ export class SkillComponent {
     {
       name: 'MySQL',
       image: 'https://skillicons.dev/icons?i=mysql',
+    },
+    {
+      name: 'Docker',
+      image: 'https://skillicons.dev/icons?i=docker',
+    },
+    {
+      name: 'Github',
+      image: 'https://skillicons.dev/icons?i=github',
     },
   ];
 }

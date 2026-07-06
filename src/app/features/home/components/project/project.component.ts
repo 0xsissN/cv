@@ -35,8 +35,24 @@ export class ProjectComponent {
       title: 'project.business.title',
       description: 'project.business.description',
       image: 'assets/images/business.webp',
-      technologies: ['Angular', '.NET', 'SQL Server'],
+      technologies: ['Angular', 'Supabase'],
       demoLink: 'https://tarija.upds.edu.bo/rueda-empresarial/',
+    },
+    {
+      id: 4,
+      title: 'project.attendance.title',
+      description: 'project.attendance.description',
+      image: 'assets/images/attendance.webp',
+      technologies: ['Angular', '.NET', 'SQL Server'],
+      demoLink: 'https://tarija.upds.edu.bo/asistencia-med/',
+    },
+    {
+      id: 5,
+      title: 'project.bandy.title',
+      description: 'project.bandy.description',
+      image: 'assets/images/bandy.webp',
+      technologies: ['Astro'],
+      demoLink: 'https://bandy-beryl.vercel.app/',
     },
   ];
 
