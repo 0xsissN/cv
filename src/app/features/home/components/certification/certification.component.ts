@@ -48,6 +48,16 @@ export class CertificationComponent {
       description: 'certification.english_for_it_2.2026.description',
       color: 'bg-orange-500',
     },
+    {
+      id: 4,
+      title: 'certification.ieee.18.title',
+      issuer: 'certification.ieee.18.issuer',
+      date: '2024',
+      image: 'assets/images/ieee_v18.webp',
+      badgeLink: 'assets/pdf/ieee_v18.pdf',
+      description: 'certification.ieee.18.description',
+      color: 'bg-blue-500'
+    }
   ];
 
   totalCerts = computed(() => Object.keys(this.certifications).length);

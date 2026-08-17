@@ -40,5 +40,9 @@
   "certification.english_for_it_2.2026.issuer": "Cisco Networking Academy",
   "certification.english_for_it_2.2026.description": "English for IT 2 is an advanced course focused on developing professional English communication skills specifically for the Information Technology field. The course emphasizes technical vocabulary, documentation writing, formal emails, presentations, and effective communication within software development and business environments.",
 
+  "certification.ieee.18.title": "IEEEXtreme 18.0",
+  "certification.ieee.18.issuer": "Institute of Electrical and Electronics Engineers",
+  "certification.ieee.18.description": "Participated in the 24-hour global programming competition, solving algorithmic and computational problems as part of a team.",
+
   "footer.reserved": "All rights reserved."
 }
