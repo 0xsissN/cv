@@ -14,13 +14,13 @@
   "project.support.title": "Soporte Técnico UPDS",
   "project.support.description": "Soporte Técnico UPDS es una plataforma centralizada diseñada para gestionar activos de TI y operaciones de soporte dentro de la institución. Actualmente, el sistema se enfoca en la gestión de inventario y está planificado expandirse con funcionalidades como préstamo de equipos, registros de mantenimiento y seguimiento de incidencias.",
 
-  "project.medical.title": "Historia Clínica de Consejería y Orientación",
+  "project.medical.title": "Sistema de Gestión de Asesoramiento Psicológico",
   "project.medical.description": "El objetivo principal de este proyecto, desarrollado en la Universidad Privada Domingo Savio (UPDS), es combinar tecnología y servicios de salud mental para crear una solución práctica, segura y fácil de usar, adaptada a las necesidades de los psicólogos dentro de un contexto académico y profesional.",
 
   "project.business.title": "Rueda de Negocios",
   "project.business.description": "Este proyecto fue diseñado y desarrollado en la Universidad Privada Domingo Savio (UPDS) como una iniciativa académica orientada a integrar tecnología e innovación empresarial. Permite a las empresas seleccionar planes de participación según sus necesidades y programar reuniones con otras compañías de manera estructurada y eficiente, ofreciendo una solución digital escalable y fácil de usar que fortalece la comunicación interempresarial y fomenta el crecimiento profesional sostenible.",
 
-  "project.attendance.title": "Sistema de Control de Asistencia Médica",
+  "project.attendance.title": "Sistema de Gestión de Asistencia a la Facultad de Medicina",
   "project.attendance.description": "Un sistema de gestión de asistencia basado en web desarrollado para la Universidad Privada Domingo Savio (UPDS). Se conecta con la base de datos académica central de la universidad para recuperar información de estudiantes, instructores y cursos, permitiendo la creación automática de cursos, el seguimiento eficiente de asistencias y la gestión centralizada de registros para la Facultad de Medicina.",
 
   "project.bandy.title": "Plataforma de E-Commerce para una tienda de productos cárnicos",
