@@ -29,6 +29,10 @@
   "certification.title": "Certificaciones",
   "certification.description": "Validación de conocimientos y habilidades técnicas",
 
+  "certification.icpc.2026.title": "ICPC-2026",
+  "certification.icpc.2026.issuer": "Concurso Internacional de Programación Universitaria",
+  "certification.icpc.2026.description": "Como participante del Concurso Internacional Universitario de Programación (ICPC), participé en una de las competencias de programación más prestigiosas y competitivas del mundo. Esta experiencia implicó resolver problemas algorítmicos y computacionales complejos bajo estrictas limitaciones de tiempo, trabajando en equipo para diseñar soluciones eficientes, optimizadas y lógicamente sólidas.",
+
   "certification.icpc.2025.title": "ICPC-2025",
   "certification.icpc.2025.issuer": "Concurso Internacional de Programación Universitaria",
   "certification.icpc.2025.description": "Como participante del Concurso Internacional Universitario de Programación (ICPC), participé en una de las competencias de programación más prestigiosas y competitivas del mundo. Esta experiencia implicó resolver problemas algorítmicos y computacionales complejos bajo estrictas limitaciones de tiempo, trabajando en equipo para diseñar soluciones eficientes, optimizadas y lógicamente sólidas.",

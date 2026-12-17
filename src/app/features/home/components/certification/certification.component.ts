@@ -18,16 +18,26 @@ export class CertificationComponent {
   certifications: Certification[] = [
     {
       id: 1,
+      title: 'certification.icpc.2026.title',
+      issuer: 'certification.icpc.2026.issuer',
+      date: '2026',
+      image: 'assets/images/icpc-2026.webp',
+      badgeLink: 'assets/pdf/icpc-2026.pdf',
+      description: 'certification.icpc.2026.description',
+      color: 'bg-green-500',
+    },
+    {
+      id: 2,
       title: 'certification.icpc.2025.title',
       issuer: 'certification.icpc.2025.issuer',
       date: '2025',
-      image: 'assets/images/icpc.webp',
-      badgeLink: 'assets/pdf/icpc.pdf',
+      image: 'assets/images/icpc-2025.webp',
+      badgeLink: 'assets/pdf/icpc-2025.pdf',
       description: 'certification.icpc.2025.description',
       color: 'bg-blue-500',
     },
     {
-      id: 2,
+      id: 3,
       title: 'certification.relational_database.2026.title',
       issuer: 'FreeCodeCamp',
       date: '2026',
@@ -38,7 +48,7 @@ export class CertificationComponent {
       color: 'bg-green-500',
     },
     {
-      id: 3,
+      id: 4,
       title: 'certification.english_for_it_2.2026.title',
       issuer: 'certification.english_for_it_2.2026.issuer',
       date: '2026',
@@ -49,7 +59,7 @@ export class CertificationComponent {
       color: 'bg-orange-500',
     },
     {
-      id: 4,
+      id: 5,
       title: 'certification.ieee.18.title',
       issuer: 'certification.ieee.18.issuer',
       date: '2024',
